@@ -1,0 +1,10 @@
+# Output files are generated — review before committing
+# Uncomment the line below if you want to track outputs in git
+# output/
+
+# Keep the output directory structure
+!output/.gitkeep
+!output/04-implementation-specs/.gitkeep
+
+# Claude auto-memory (personal)
+.claude/projects/
